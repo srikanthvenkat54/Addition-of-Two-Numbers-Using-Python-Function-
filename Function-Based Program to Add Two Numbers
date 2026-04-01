@@ -1,0 +1,40 @@
+Project Overview
+This project is a simple Python program that demonstrates the use of functions to perform addition of two numbers.
+The user provides input values, and the program processes them using a function to return and display the result.
+
+Features
+Accepts user input
+Uses function-based programming
+Performs arithmetic operation (addition)
+Returns result from function
+Displays output clearly
+
+Problem Statement
+Manual calculation of numbers may lead to errors. A simple program is required to accept two numbers from the user and calculate their sum using a function.
+
+Objective
+To develop a Python program to add two numbers
+To understand the use of functions in Python
+To take input from the user and display the result
+To perform a basic arithmetic operation
+Tools Used
+Python 3
+VS Code / IDLE
+
+Description
+This program calculates the sum of two numbers entered by the user.
+A function is defined to take two inputs and return their sum.
+The user inputs are passed to the function, and the result is displayed.
+
+Algorithm
+Start the program
+Define a function to add two numbers
+Accept first number from user
+Accept second number from user
+Call the function with inputs
+Store the returned result
+Display the sum
+End the program
+
+Conclusion
+This project demonstrates how Python functions can be used to perform simple arithmetic operations. It helps in understanding code reusability, user input handling, and basic programming logic.
